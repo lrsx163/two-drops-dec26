@@ -1,5 +1,8 @@
+"""Write the passive-aggressive coffee machine note to /output/entry.txt."""
+
 import os
 
+# The entry itself: one hilariously polite line, kept exactly as entered.
 NOTE = (
     "Thank you for the two drops\u2014I've framed them as a memorial "
     "to the full pot you enjoyed and the refill you bravely declined."
